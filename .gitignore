@@ -1,0 +1,4 @@
+report/logs/*
+report/dashboards/
+!report/logs/.gitkeep
+jmeter.log
